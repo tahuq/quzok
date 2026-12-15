@@ -1,0 +1,4 @@
+[project]
+name = "quzok"
+version = "0.1.0"
+description = "Locale match checks for locale identifiers (python, single file, no dependencies)"
